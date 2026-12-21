@@ -1,0 +1,19 @@
+{
+  "title": "Erdős Problem #64 (Erdős–Gyárfás Conjecture): Verified Partial Bounds and Constructive Records",
+  "description": "Zero-dependency pure Python 3 verifiable certificates for Erdős Problem #64: (1) Improved finite graphs avoiding {C4, C8, C16, C32, C64} of order 8,599 (delta >= 3, -72 vertices vs 8,671) and 8,708 (cubic, -8 vertices vs 8,716), plus explicit C128 witnesses and a C64 negative control; (2) Cubic subclass lower bounds >= 3,618 (claw-free), >= 3,430 (1 claw center), and >= 3,356 (2 claw centers).",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Italiano, Fabio"
+    }
+  ],
+  "keywords": [
+    "Erdos Problem 64",
+    "Erdos-Gyarfas conjecture",
+    "graph theory",
+    "power of two cycles",
+    "cubic graphs",
+    "computational certificates"
+  ]
+}
